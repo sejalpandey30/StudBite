@@ -1,0 +1,16 @@
+{
+  "name": "StudBite — Eat Together. Save Together.",
+  "short_name": "StudBite",
+  "description": "The intelligent campus food and grocery demand network for verified college communities.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#EA580C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
