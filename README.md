@@ -6,6 +6,12 @@ StudBite is a campus food and grocery coordination platform for college students
 
 The project is designed to run immediately in demo mode with seeded campus data. It can also be connected to Supabase for authentication, persisted data, row-level security, and realtime updates, with optional Gemini AI and Swiggy MCP integrations.
 
+## Product Trailer
+
+[![Watch the StudBite Launch Trailer](public/trailer/studbite-trailer-preview.gif)](https://github.com/sejalpandey30/StudBite/raw/main/public/trailer/studbite-trailer.mp4)
+
+> Click the preview above to watch or download the full **720p30 HD MP4 trailer with audio** ([`public/trailer/studbite-trailer.mp4`](public/trailer/studbite-trailer.mp4)).
+
 ## Why StudBite
 
 Campus students often pay more for individual delivery orders and struggle to coordinate grocery restocking with roommates. StudBite organizes both problems around a student's college, hostel or campus zone, diet, hunger level, and budget.
